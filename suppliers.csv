@@ -1,0 +1,6 @@
+supplier_id,supplier_name,city,avg_lead_time_days,ordering_cost_inr
+SUP01,Delhi Colour Labs,Delhi,5,2500
+SUP02,Mumbai Cosmetic Co.,Mumbai,8,4000
+SUP03,Gujarat Packaging & Care,Ahmedabad,7,3200
+SUP04,Baddi Skincare OEM,Baddi,10,4500
+SUP05,Bengaluru BioActives,Bengaluru,12,5000

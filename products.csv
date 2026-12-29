@@ -1,0 +1,30 @@
+sku_id,product_name,category,shade_code,supplier_id,unit_cost_inr,mrp_inr,holding_cost_pct,shelf_life_months,safety_stock_units,reorder_point
+MARS-LIP-001,Matte Muse Lipstick (01-Nude),Lipstick,01-Nude,SUP01,120,299,0.28,36,182,461
+MARS-LIP-002,Matte Muse Lipstick (02-Berry),Lipstick,02-Berry,SUP01,120,299,0.24,36,186,357
+MARS-LIP-003,Matte Muse Lipstick (03-Ruby),Lipstick,03-Ruby,SUP01,120,299,0.2,36,182,403
+MARS-LIP-004,Matte Muse Lipstick (04-Mocha),Lipstick,04-Mocha,SUP01,120,299,0.21,36,154,341
+MARS-LIP-005,Matte Muse Lipstick (05-Mauve),Lipstick,05-Mauve,SUP01,120,299,0.25,36,183,434
+MARS-LIP-006,Matte Muse Lipstick (06-Coral),Lipstick,06-Coral,SUP01,120,299,0.25,36,132,233
+MARS-LIP-007,Velvet Lip Crayon (01-Rose),Lipstick,01-Rose,SUP01,110,279,0.18,36,237,374
+MARS-LIP-008,Velvet Lip Crayon (02-Plum),Lipstick,02-Plum,SUP01,110,279,0.21,36,100,360
+MARS-LIP-009,Velvet Lip Crayon (03-Caramel),Lipstick,03-Caramel,SUP01,110,279,0.21,36,101,289
+MARS-LIP-010,Velvet Lip Crayon (04-Crimson),Lipstick,04-Crimson,SUP01,110,279,0.18,36,138,407
+MARS-FOU-011,Skin Glow Foundation (01-Ivory),Foundation,01-Ivory,SUP02,210,549,0.19,24,94,383
+MARS-FOU-012,Skin Glow Foundation (02-WarmBeige),Foundation,02-WarmBeige,SUP02,210,549,0.23,24,130,337
+MARS-FOU-013,Skin Glow Foundation (03-Honey),Foundation,03-Honey,SUP02,210,549,0.27,24,143,373
+MARS-FOU-014,Skin Glow Foundation (04-Tan),Foundation,04-Tan,SUP02,210,549,0.23,24,214,334
+MARS-FOU-015,Skin Glow Foundation (05-Deep),Foundation,05-Deep,SUP02,210,549,0.27,24,97,328
+MARS-FOU-016,Blurring Primer Base (00-Clear),Foundation,00-Clear,SUP02,175,449,0.18,24,93,201
+MARS-FOU-017,Blurring Primer Base (01-Illuminating),Foundation,01-Illuminating,SUP02,175,449,0.2,24,209,392
+MARS-EYE-018,SmudgeProof Liquid Liner (01-JetBlack),Eyeliner,01-JetBlack,SUP03,75,199,0.2,24,87,361
+MARS-EYE-019,SmudgeProof Liquid Liner (02-Brown),Eyeliner,02-Brown,SUP03,75,199,0.2,24,160,423
+MARS-EYE-020,Kohl Kajal Pencil (01-IntenseBlack),Eyeliner,01-IntenseBlack,SUP03,65,179,0.22,30,211,312
+MARS-EYE-021,Kohl Kajal Pencil (02-Emerald),Eyeliner,02-Emerald,SUP03,65,179,0.24,30,133,338
+MARS-SKI-022,Vitamin C Glow Serum (30ml-Std),Skincare,30ml-Std,SUP04,240,599,0.27,18,225,368
+MARS-SKI-023,Vitamin C Glow Serum (50ml-Large),Skincare,50ml-Large,SUP04,240,599,0.27,18,93,287
+MARS-SKI-024,Hydra Gel Moisturizer (50g-Std),Skincare,50g-Std,SUP04,190,499,0.23,18,119,300
+MARS-SKI-025,Hydra Gel Moisturizer (100g-Large),Skincare,100g-Large,SUP04,190,499,0.28,18,103,356
+MARS-SKI-026,SPF 50 Dewy Sunscreen (50ml-Std),Skincare,50ml-Std,SUP05,180,479,0.21,18,203,343
+MARS-SKI-027,Niacinamide Pore Toner (100ml-Std),Skincare,100ml-Std,SUP05,150,399,0.18,18,124,288
+MARS-EYE-028,Volumizing Mascara (01-Black),Eyeliner,01-Black,SUP03,130,349,0.22,24,88,275
+MARS-EYE-029,Volumizing Mascara (02-Waterproof),Eyeliner,02-Waterproof,SUP03,130,349,0.26,24,215,377
